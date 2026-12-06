@@ -109,13 +109,15 @@ plt.show()
 
 ## PROPAGATION LOSS:
 
-<img width="1600" height="1416" alt="WhatsApp Image 2026-10-15 at 2 34 21 PM" src="https://github.com/user-attachments/assets/8c0eb939-9a24-48a5-8a2d-c0d018d0ed80" />
+<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/1864cf01-bc54-492f-9dc6-8a7f9657fc23" />
+
 
 <img width="844" height="470" alt="image" src="https://github.com/user-attachments/assets/7d989dff-eec5-454e-8528-92b9863cfe4a" />
 
 ## BENDING LOSS:
 
-<img width="1280" height="1129" alt="WhatsApp Image 2026-10-15 at 2 34 01 PM" src="https://github.com/user-attachments/assets/46977b58-ff89-4ac7-adca-b0e976d4c7bf" />
+<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/12998d51-c086-4417-84ca-5767a1b99782" />
+
 
 <img width="844" height="470" alt="image" src="https://github.com/user-attachments/assets/eb6b8948-4d4e-488d-a592-e2fc098bb9cd" />
 
